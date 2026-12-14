@@ -68,5 +68,6 @@ python tests/test_robustness.py      # 카메라 악조건 강건성 시험
 
 | 파일 | 내용 |
 |---|---|
+| [소개영상_SteelGuardian.mp4](docs/소개영상_SteelGuardian.mp4) | 해커톤 최종 소개 영상 (2분) |
 | [발표자료_SteelGuardian.pdf](docs/발표자료_SteelGuardian.pdf) | 해커톤 발표 자료 |
 | [보고서_AI비전_성능_과적합_분석.pdf](docs/보고서_AI비전_성능_과적합_분석.pdf) | AI 비전 파트 성능·과적합 분석 보고서 |
