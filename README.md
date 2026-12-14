@@ -14,6 +14,12 @@ K-뉴딜 아카데미 2026 AI 해커톤 (비전AI / 딥러닝 과정) · 5인 �
 
 </div>
 
+## 🎬 소개 영상
+
+![SteelGuardian 소개 미리보기](docs/demo_preview.gif)
+
+전체 영상(2분)은 [여기서 받을 수 있어요](https://github.com/chajuhyun/steelguardian-anomaly-inspection/raw/main/docs/steelguardian_video.mp4).
+
 ## 왜 비지도 학습인가
 
 제조 현장에는 정상품 사진은 많지만 불량품 사진은 드물어요. YOLO 같은 지도학습은 불량 사진 수천 장과 라벨이 필요하고, **학습하지 않은 새로운 결함은 정상으로 통과시킬 수 있어요.** 그래서 정상 부품의 패턴만 학습하고, 정상 분포에서 벗어난 부분을 결함으로 찾는 PatchCore를 골랐어요.
@@ -68,6 +74,6 @@ python tests/test_robustness.py      # 카메라 악조건 강건성 시험
 
 | 파일 | 내용 |
 |---|---|
-| [소개영상_SteelGuardian.mp4](docs/소개영상_SteelGuardian.mp4) | 해커톤 최종 소개 영상 (2분) |
+| [steelguardian_video.mp4](https://github.com/chajuhyun/steelguardian-anomaly-inspection/raw/main/docs/steelguardian_video.mp4) | 해커톤 최종 소개 영상 (2분) |
 | [발표자료_SteelGuardian.pdf](docs/발표자료_SteelGuardian.pdf) | 해커톤 발표 자료 |
 | [보고서_AI비전_성능_과적합_분석.pdf](docs/보고서_AI비전_성능_과적합_분석.pdf) | AI 비전 파트 성능·과적합 분석 보고서 |
